@@ -1,5 +1,3 @@
-Welcome to the ansible-test wiki!
-
 <!DOCTYPE html>
 <html lang="en">
    <head>
